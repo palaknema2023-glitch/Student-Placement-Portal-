@@ -1,0 +1,534 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PlaceTrack | Student Placement Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <span>Place</span>Track
+        </div>
+
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="#companies">Companies</a>
+            <a href="#eligibility">Eligibility</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+
+        <button id="themeBtn" class="theme-btn">
+            🌙
+        </button>
+
+    </header>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="hero-tag">🎓 STUDENT PLACEMENT PORTAL</p>
+
+            <h1>
+                Your Career.
+                <span>Your Future.</span>
+                Your Track.
+            </h1>
+
+            <p class="hero-description">
+                Discover placement opportunities, check your eligibility,
+                track applications and prepare for your dream company.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#companies" class="primary-btn">
+                    Explore Jobs →
+                </a>
+
+                <a href="#eligibility" class="secondary-btn">
+                    Check Eligibility
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-card">
+
+            <div class="floating-card">
+
+                <div class="card-header">
+                    <span>Placement Status</span>
+                    <span class="status-dot">●</span>
+                </div>
+
+                <h2>85%</h2>
+
+                <p>Placement Preparation</p>
+
+                <div class="progress">
+                    <div class="progress-bar"></div>
+                </div>
+
+                <div class="mini-stats">
+
+                    <div>
+                        <strong>12</strong>
+                        <small>Applications</small>
+                    </div>
+
+                    <div>
+                        <strong>5</strong>
+                        <small>Shortlisted</small>
+                    </div>
+
+                    <div>
+                        <strong>2</strong>
+                        <small>Interviews</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= STATISTICS ================= -->
+
+    <section class="statistics">
+
+        <div class="stat-card">
+            <h2>50+</h2>
+            <p>Companies</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>120+</h2>
+            <p>Job Opportunities</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>500+</h2>
+            <p>Students</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>85%</h2>
+            <p>Placement Rate</p>
+        </div>
+
+    </section>
+
+
+    <!-- ================= COMPANIES ================= -->
+
+    <section class="section" id="companies">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="section-label">OPPORTUNITIES</p>
+
+                <h2>
+                    Latest Placement Opportunities
+                </h2>
+            </div>
+
+            <a href="companies.html" class="view-all">
+                View All →
+            </a>
+
+        </div>
+
+
+        <!-- SEARCH -->
+
+        <div class="search-area">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search company or job role..."
+            >
+
+            <select id="locationFilter">
+
+                <option value="all">
+                    All Locations
+                </option>
+
+                <option value="Bangalore">
+                    Bangalore
+                </option>
+
+                <option value="Pune">
+                    Pune
+                </option>
+
+                <option value="Hyderabad">
+                    Hyderabad
+                </option>
+
+                <option value="Mumbai">
+                    Mumbai
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- COMPANY CARDS -->
+
+        <div class="company-grid" id="companyContainer">
+
+            <!-- Card 1 -->
+
+            <div
+                class="company-card"
+                data-company="Capgemini"
+                data-role="Analyst"
+                data-location="Bangalore"
+            >
+
+                <div class="company-top">
+
+                    <div class="company-logo capgemini">
+                        C
+                    </div>
+
+                    <button class="save-btn">
+                        ♡
+                    </button>
+
+                </div>
+
+                <h3>Capgemini</h3>
+
+                <p class="role">
+                    Analyst / Software Engineer
+                </p>
+
+                <div class="job-details">
+
+                    <span>📍 Bangalore</span>
+                    <span>💰 ₹4.5 - 7 LPA</span>
+
+                </div>
+
+                <div class="skills">
+
+                    <span>Java</span>
+                    <span>SQL</span>
+                    <span>DSA</span>
+
+                </div>
+
+                <div class="eligibility">
+                    CGPA 6.0+ • No active backlogs
+                </div>
+
+                <button
+                    class="apply-btn"
+                    onclick="applyJob('Capgemini')"
+                >
+                    Apply Now
+                </button>
+
+            </div>
+
+
+            <!-- Card 2 -->
+
+            <div
+                class="company-card"
+                data-company="TCS"
+                data-role="Software Engineer"
+                data-location="Pune"
+            >
+
+                <div class="company-top">
+
+                    <div class="company-logo tcs">
+                        T
+                    </div>
+
+                    <button class="save-btn">
+                        ♡
+                    </button>
+
+                </div>
+
+                <h3>TCS</h3>
+
+                <p class="role">
+                    Software Engineer
+                </p>
+
+                <div class="job-details">
+
+                    <span>📍 Pune</span>
+                    <span>💰 ₹4 - 8 LPA</span>
+
+                </div>
+
+                <div class="skills">
+
+                    <span>Java</span>
+                    <span>Python</span>
+                    <span>SQL</span>
+
+                </div>
+
+                <div class="eligibility">
+                    CGPA 6.0+ • No active backlogs
+                </div>
+
+                <button
+                    class="apply-btn"
+                    onclick="applyJob('TCS')"
+                >
+                    Apply Now
+                </button>
+
+            </div>
+
+
+            <!-- Card 3 -->
+
+            <div
+                class="company-card"
+                data-company="HCLTech"
+                data-role="Java Developer"
+                data-location="Noida"
+            >
+
+                <div class="company-top">
+
+                    <div class="company-logo hcl">
+                        H
+                    </div>
+
+                    <button class="save-btn">
+                        ♡
+                    </button>
+
+                </div>
+
+                <h3>HCLTech</h3>
+
+                <p class="role">
+                    Java Developer
+                </p>
+
+                <div class="job-details">
+
+                    <span>📍 Noida</span>
+                    <span>💰 ₹4 - 7 LPA</span>
+
+                </div>
+
+                <div class="skills">
+
+                    <span>Java</span>
+                    <span>Spring</span>
+                    <span>SQL</span>
+
+                </div>
+
+                <div class="eligibility">
+                    CGPA 6.5+ • No active backlogs
+                </div>
+
+                <button
+                    class="apply-btn"
+                    onclick="applyJob('HCLTech')"
+                >
+                    Apply Now
+                </button>
+
+            </div>
+
+
+            <!-- Card 4 -->
+
+            <div
+                class="company-card"
+                data-company="Infosys"
+                data-role="Systems Engineer"
+                data-location="Hyderabad"
+            >
+
+                <div class="company-top">
+
+                    <div class="company-logo infosys">
+                        I
+                    </div>
+
+                    <button class="save-btn">
+                        ♡
+                    </button>
+
+                </div>
+
+                <h3>Infosys</h3>
+
+                <p class="role">
+                    Systems Engineer
+                </p>
+
+                <div class="job-details">
+
+                    <span>📍 Hyderabad</span>
+                    <span>💰 ₹3.6 - 6 LPA</span>
+
+                </div>
+
+                <div class="skills">
+
+                    <span>Java</span>
+                    <span>DBMS</span>
+                    <span>OOP</span>
+
+                </div>
+
+                <div class="eligibility">
+                    CGPA 6.0+ • No active backlogs
+                </div>
+
+                <button
+                    class="apply-btn"
+                    onclick="applyJob('Infosys')"
+                >
+                    Apply Now
+                </button>
+
+            </div>
+
+        </div>
+
+        <p id="noResults" class="no-results">
+            No opportunities found.
+        </p>
+
+    </section>
+
+
+    <!-- ================= ELIGIBILITY ================= -->
+
+    <section class="eligibility-section" id="eligibility">
+
+        <div class="eligibility-content">
+
+            <p class="section-label">
+                SMART FEATURE
+            </p>
+
+            <h2>
+                Check Your Placement Eligibility
+            </h2>
+
+            <p>
+                Enter your academic details and instantly check
+                whether you meet the basic placement criteria.
+            </p>
+
+        </div>
+
+
+        <div class="eligibility-box">
+
+            <div class="input-group">
+
+                <label>
+                    Your CGPA
+                </label>
+
+                <input
+                    type="number"
+                    id="cgpa"
+                    placeholder="e.g. 7.5"
+                    step="0.01"
+                    min="0"
+                    max="10"
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>
+                    Number of Backlogs
+                </label>
+
+                <input
+                    type="number"
+                    id="backlogs"
+                    placeholder="e.g. 0"
+                    min="0"
+                >
+
+            </div>
+
+
+            <button
+                class="check-btn"
+                onclick="checkEligibility()"
+            >
+                Check Eligibility
+            </button>
+
+
+            <div
+                id="eligibilityResult"
+                class="eligibility-result"
+            ></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-logo">
+            <span>Place</span>Track
+        </div>
+
+        <p>
+            Helping students track opportunities and build their careers.
+        </p>
+
+        <p class="copyright">
+            © 2026 PlaceTrack. Built for students.
+        </p>
+
+    </footer>
+
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>
